@@ -1,12 +1,14 @@
 
 import React from "react";
 import { ThemeProvider } from "./ThemeContext";
-import Blog from "./Blog";
+
+import TodoList from "./TodoList";
 
 function App() {
   return (
     <ThemeProvider>
-      <Blog />
+    
+      <TodoList />
     </ThemeProvider>
   );
 }
